@@ -1,0 +1,5 @@
+projekt.zip
+data/game.csv
+*.pyc
+src/__pycache__
+*.ipynb
